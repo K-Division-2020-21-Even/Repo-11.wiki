@@ -14,7 +14,7 @@
 |10|Do you need to work it on switch on/off mechanism |Yes| Objective |
 |11|Does it need to have any display functions| Some basic functions| Objective |
 |12|How many functions should it have ? |Less than four functions |Objective |
-|13|How many legs should the bot should have |Maximum four |Constraint|
+|13|How many legs should the bot should have ? |Maximum four |Constraint|
 |14|Does the bot have lighting material| Yes |Function|
 |15|what should be the maximum charging capacity of the battery ? |Normal capacity is sufficient |Constraint |
 
